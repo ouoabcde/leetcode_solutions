@@ -60,7 +60,7 @@
 ## Arrays & Hashing + Prefix Sum
 
 Easy
-- [ ] 1. Two Sum
+- [x] 1. Two Sum
 - [ ] 242. Valid Anagram
 - [ ] 303. Range Sum Query - Immutable
 

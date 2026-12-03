@@ -60,228 +60,228 @@
 ## Arrays & Hashing + Prefix Sum
 
 Easy
-- [x] 1. Two Sum
-- [ ] 242. Valid Anagram
-- [ ] 303. Range Sum Query - Immutable
+- [x] [1. Two Sum](https://leetcode.com/problems/two-sum/)
+- [ ] [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/)
+- [ ] [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/)
 
 Medium
-- [ ] 49. Group Anagrams
-- [ ] 347. Top K Frequent Elements
-- [ ] 238. Product of Array Except Self
-- [ ] 560. Subarray Sum Equals K
-- [ ] (선택) 128. Longest Consecutive Sequence
-- [ ] (선택) 36. Valid Sudoku
+- [ ] [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/)
+- [ ] [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
+- [ ] [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
+- [ ] [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/)
+- [ ] (선택) [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)
+- [ ] (선택) [36. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/)
 
 ## Two Pointers
 
 Easy
-- [ ] 125. Valid Palindrome
-- [ ] 283. Move Zeroes
-- [ ] 392. Is Subsequence
+- [ ] [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
+- [ ] [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/)
+- [ ] [392. Is Subsequence](https://leetcode.com/problems/is-subsequence/)
 
 Medium
-- [ ] 167. Two Sum II - Input Array Is Sorted
-- [ ] 15. 3Sum
-- [ ] 11. Container With Most Water
-- [ ] 1679. Max Number of K-Sum Pairs
-- [ ] (선택, Hard) 42. Trapping Rain Water
+- [ ] [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
+- [ ] [15. 3Sum](https://leetcode.com/problems/3sum/)
+- [ ] [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
+- [ ] [1679. Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/)
+- [ ] (선택, Hard) [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
 
 ## Sliding Window
 
 Easy
-- [ ] 121. Best Time to Buy and Sell Stock
-- [ ] 643. Maximum Average Subarray I
-- [ ] 219. Contains Duplicate II
+- [ ] [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
+- [ ] [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/)
+- [ ] [219. Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/)
 
 Medium
-- [ ] 3. Longest Substring Without Repeating Characters
-- [ ] 1004. Max Consecutive Ones III
-- [ ] 567. Permutation in String
-- [ ] 424. Longest Repeating Character Replacement
-- [ ] (선택) 1493. Longest Subarray of 1's After Deleting One Element
+- [ ] [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
+- [ ] [1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/)
+- [ ] [567. Permutation in String](https://leetcode.com/problems/permutation-in-string/)
+- [ ] [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)
+- [ ] (선택) [1493. Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/)
 
 ## Stack & Monotonic Stack
 
 Easy
-- [ ] 20. Valid Parentheses
-- [ ] 1047. Remove All Adjacent Duplicates In String
-- [ ] 232. Implement Queue using Stacks
+- [ ] [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)
+- [ ] [1047. Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/)
+- [ ] [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/)
 
 Medium
-- [ ] 155. Min Stack
-- [ ] 150. Evaluate Reverse Polish Notation
-- [ ] 739. Daily Temperatures
-- [ ] 394. Decode String
-- [ ] (선택) 735. Asteroid Collision
-- [ ] (선택) 901. Online Stock Span
-- [ ] (선택) 853. Car Fleet
+- [ ] [155. Min Stack](https://leetcode.com/problems/min-stack/)
+- [ ] [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/)
+- [ ] [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/)
+- [ ] [394. Decode String](https://leetcode.com/problems/decode-string/)
+- [ ] (선택) [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/)
+- [ ] (선택) [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/)
+- [ ] (선택) [853. Car Fleet](https://leetcode.com/problems/car-fleet/)
 
 ## Binary Search
 
 Easy
-- [ ] 704. Binary Search
-- [ ] 35. Search Insert Position
-- [ ] 374. Guess Number Higher or Lower
+- [ ] [704. Binary Search](https://leetcode.com/problems/binary-search/)
+- [ ] [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/)
+- [ ] [374. Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/)
 
 Medium
-- [ ] 74. Search a 2D Matrix
-- [ ] 875. Koko Eating Bananas
-- [ ] 153. Find Minimum in Rotated Sorted Array
-- [ ] 33. Search in Rotated Sorted Array
-- [ ] (선택) 162. Find Peak Element
-- [ ] (선택) 2300. Successful Pairs of Spells and Potions
+- [ ] [74. Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/)
+- [ ] [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/)
+- [ ] [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
+- [ ] [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/)
+- [ ] (선택) [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/)
+- [ ] (선택) [2300. Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/)
 
 ## Linked List
 
 Easy
-- [ ] 206. Reverse Linked List
-- [ ] 21. Merge Two Sorted Lists
-- [ ] 141. Linked List Cycle
-- [ ] 876. Middle of the Linked List
+- [ ] [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/)
+- [ ] [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)
+- [ ] [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/)
+- [ ] [876. Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/)
 
 Medium
-- [ ] 19. Remove Nth Node From End of List
-- [ ] 143. Reorder List
-- [ ] 2. Add Two Numbers
-- [ ] 138. Copy List with Random Pointer
-- [ ] (선택) 328. Odd Even Linked List
-- [ ] (선택) 146. LRU Cache
+- [ ] [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)
+- [ ] [143. Reorder List](https://leetcode.com/problems/reorder-list/)
+- [ ] [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)
+- [ ] [138. Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/)
+- [ ] (선택) [328. Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/)
+- [ ] (선택) [146. LRU Cache](https://leetcode.com/problems/lru-cache/)
 
 ## Trees (DFS / BFS / BST)
 
 Easy
-- [ ] 226. Invert Binary Tree
-- [ ] 104. Maximum Depth of Binary Tree
-- [ ] 110. Balanced Binary Tree
-- [ ] 543. Diameter of Binary Tree
+- [ ] [226. Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/)
+- [ ] [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
+- [ ] [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/)
+- [ ] [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/)
 
 Medium
-- [ ] 102. Binary Tree Level Order Traversal
-- [ ] 236. Lowest Common Ancestor of a Binary Tree
-- [ ] 98. Validate Binary Search Tree
-- [ ] 230. Kth Smallest Element in a BST
-- [ ] (선택) 199. Binary Tree Right Side View
-- [ ] (선택) 1448. Count Good Nodes in Binary Tree
-- [ ] (선택) 105. Construct Binary Tree from Preorder and Inorder Traversal
+- [ ] [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)
+- [ ] [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)
+- [ ] [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)
+- [ ] [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)
+- [ ] (선택) [199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/)
+- [ ] (선택) [1448. Count Good Nodes in Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/)
+- [ ] (선택) [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)
 
 ## Heap / Priority Queue + Trie
 
 Easy
-- [ ] 703. Kth Largest Element in a Stream
-- [ ] 1046. Last Stone Weight
-- [ ] 700. Search in a Binary Search Tree
+- [ ] [703. Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/)
+- [ ] [1046. Last Stone Weight](https://leetcode.com/problems/last-stone-weight/)
+- [ ] [700. Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/)
 
 Medium
-- [ ] 215. Kth Largest Element in an Array
-- [ ] 973. K Closest Points to Origin
-- [ ] 208. Implement Trie (Prefix Tree)
-- [ ] 211. Design Add and Search Words Data Structure
-- [ ] (선택) 621. Task Scheduler
-- [ ] (선택) 2336. Smallest Number in Infinite Set
+- [ ] [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/)
+- [ ] [973. K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/)
+- [ ] [208. Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/)
+- [ ] [211. Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/)
+- [ ] (선택) [621. Task Scheduler](https://leetcode.com/problems/task-scheduler/)
+- [ ] (선택) [2336. Smallest Number in Infinite Set](https://leetcode.com/problems/smallest-number-in-infinite-set/)
 
 ## Backtracking
 
 Easy (입문)
-- [ ] 1863. Sum of All Subset XOR Totals
-- [ ] 78. Subsets
-- [ ] 77. Combinations
+- [ ] [1863. Sum of All Subset XOR Totals](https://leetcode.com/problems/sum-of-all-subset-xor-totals/)
+- [ ] [78. Subsets](https://leetcode.com/problems/subsets/)
+- [ ] [77. Combinations](https://leetcode.com/problems/combinations/)
 
 Medium
-- [ ] 46. Permutations
-- [ ] 39. Combination Sum
-- [ ] 17. Letter Combinations of a Phone Number
-- [ ] 79. Word Search
-- [ ] (선택) 90. Subsets II
-- [ ] (선택) 40. Combination Sum II
-- [ ] (선택) 131. Palindrome Partitioning
+- [ ] [46. Permutations](https://leetcode.com/problems/permutations/)
+- [ ] [39. Combination Sum](https://leetcode.com/problems/combination-sum/)
+- [ ] [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)
+- [ ] [79. Word Search](https://leetcode.com/problems/word-search/)
+- [ ] (선택) [90. Subsets II](https://leetcode.com/problems/subsets-ii/)
+- [ ] (선택) [40. Combination Sum II](https://leetcode.com/problems/combination-sum-ii/)
+- [ ] (선택) [131. Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/)
 
 ## Graphs I (BFS / DFS)
 
 Easy
-- [ ] 733. Flood Fill
-- [ ] 997. Find the Town Judge
-- [ ] 1971. Find if Path Exists in Graph
+- [ ] [733. Flood Fill](https://leetcode.com/problems/flood-fill/)
+- [ ] [997. Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/)
+- [ ] [1971. Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/)
 
 Medium
-- [ ] 200. Number of Islands
-- [ ] 695. Max Area of Island
-- [ ] 994. Rotting Oranges
-- [ ] 133. Clone Graph
-- [ ] (선택) 841. Keys and Rooms
-- [ ] (선택) 417. Pacific Atlantic Water Flow
-- [ ] (선택) 1466. Reorder Routes to Make All Paths Lead to the City Zero
+- [ ] [200. Number of Islands](https://leetcode.com/problems/number-of-islands/)
+- [ ] [695. Max Area of Island](https://leetcode.com/problems/max-area-of-island/)
+- [ ] [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/)
+- [ ] [133. Clone Graph](https://leetcode.com/problems/clone-graph/)
+- [ ] (선택) [841. Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/)
+- [ ] (선택) [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/)
+- [ ] (선택) [1466. Reorder Routes to Make All Paths Lead to the City Zero](https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/)
 
 ## Graphs II (위상정렬 / Union-Find / Dijkstra)
 
 Easy (워밍업)
-- [ ] 1971. Find if Path Exists in Graph (Union-Find로 다시 풀기)
-- [ ] 1926. Nearest Exit from Entrance in Maze
+- [ ] [1971. Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) (Union-Find로 다시 풀기)
+- [ ] [1926. Nearest Exit from Entrance in Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/)
 
 Medium
-- [ ] 207. Course Schedule
-- [ ] 210. Course Schedule II
-- [ ] 547. Number of Provinces
-- [ ] 743. Network Delay Time
-- [ ] (선택) 684. Redundant Connection
-- [ ] (선택) 1584. Min Cost to Connect All Points
-- [ ] (선택) 399. Evaluate Division
+- [ ] [207. Course Schedule](https://leetcode.com/problems/course-schedule/)
+- [ ] [210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/)
+- [ ] [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/)
+- [ ] [743. Network Delay Time](https://leetcode.com/problems/network-delay-time/)
+- [ ] (선택) [684. Redundant Connection](https://leetcode.com/problems/redundant-connection/)
+- [ ] (선택) [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/)
+- [ ] (선택) [399. Evaluate Division](https://leetcode.com/problems/evaluate-division/)
 
 ## Greedy + Intervals
 
 Easy
-- [ ] 605. Can Place Flowers
-- [ ] 455. Assign Cookies
-- [ ] 53. Maximum Subarray
+- [ ] [605. Can Place Flowers](https://leetcode.com/problems/can-place-flowers/)
+- [ ] [455. Assign Cookies](https://leetcode.com/problems/assign-cookies/)
+- [ ] [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)
 
 Medium
-- [ ] 55. Jump Game
-- [ ] 134. Gas Station
-- [ ] 56. Merge Intervals
-- [ ] 435. Non-overlapping Intervals
-- [ ] (선택) 45. Jump Game II
-- [ ] (선택) 452. Minimum Number of Arrows to Burst Balloons
-- [ ] (선택) 57. Insert Interval
-- [ ] (선택) 763. Partition Labels
+- [ ] [55. Jump Game](https://leetcode.com/problems/jump-game/)
+- [ ] [134. Gas Station](https://leetcode.com/problems/gas-station/)
+- [ ] [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/)
+- [ ] [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/)
+- [ ] (선택) [45. Jump Game II](https://leetcode.com/problems/jump-game-ii/)
+- [ ] (선택) [452. Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/)
+- [ ] (선택) [57. Insert Interval](https://leetcode.com/problems/insert-interval/)
+- [ ] (선택) [763. Partition Labels](https://leetcode.com/problems/partition-labels/)
 
 ## DP 1-D
 
 Easy
-- [ ] 70. Climbing Stairs
-- [ ] 746. Min Cost Climbing Stairs
-- [ ] 1137. N-th Tribonacci Number
+- [ ] [70. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/)
+- [ ] [746. Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/)
+- [ ] [1137. N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/)
 
 Medium
-- [ ] 198. House Robber
-- [ ] 213. House Robber II
-- [ ] 322. Coin Change
-- [ ] 300. Longest Increasing Subsequence
-- [ ] 139. Word Break
-- [ ] (선택) 416. Partition Equal Subset Sum
-- [ ] (선택) 5. Longest Palindromic Substring
-- [ ] (선택) 152. Maximum Product Subarray
+- [ ] [198. House Robber](https://leetcode.com/problems/house-robber/)
+- [ ] [213. House Robber II](https://leetcode.com/problems/house-robber-ii/)
+- [ ] [322. Coin Change](https://leetcode.com/problems/coin-change/)
+- [ ] [300. Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/)
+- [ ] [139. Word Break](https://leetcode.com/problems/word-break/)
+- [ ] (선택) [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/)
+- [ ] (선택) [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)
+- [ ] (선택) [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/)
 
 ## DP 2-D + Bit Manipulation
 
 Easy
-- [ ] 136. Single Number
-- [ ] 338. Counting Bits
-- [ ] 62. Unique Paths
+- [ ] [136. Single Number](https://leetcode.com/problems/single-number/)
+- [ ] [338. Counting Bits](https://leetcode.com/problems/counting-bits/)
+- [ ] [62. Unique Paths](https://leetcode.com/problems/unique-paths/)
 
 Medium
-- [ ] 1143. Longest Common Subsequence
-- [ ] 64. Minimum Path Sum
-- [ ] 518. Coin Change II
-- [ ] 72. Edit Distance
-- [ ] (선택) 714. Best Time to Buy and Sell Stock with Transaction Fee
-- [ ] (선택) 221. Maximal Square
-- [ ] (선택) 120. Triangle
+- [ ] [1143. Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)
+- [ ] [64. Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/)
+- [ ] [518. Coin Change II](https://leetcode.com/problems/coin-change-ii/)
+- [ ] [72. Edit Distance](https://leetcode.com/problems/edit-distance/)
+- [ ] (선택) [714. Best Time to Buy and Sell Stock with Transaction Fee](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/)
+- [ ] (선택) [221. Maximal Square](https://leetcode.com/problems/maximal-square/)
+- [ ] (선택) [120. Triangle](https://leetcode.com/problems/triangle/)
 
 ## 번외. Matrix / Math + Design
 
-- [ ] 48. Rotate Image
-- [ ] 54. Spiral Matrix
-- [ ] 73. Set Matrix Zeroes
-- [ ] 202. Happy Number
-- [ ] 50. Pow(x, n)
-- [ ] 146. LRU Cache
-- [ ] 380. Insert Delete GetRandom O(1)
+- [ ] [48. Rotate Image](https://leetcode.com/problems/rotate-image/)
+- [ ] [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)
+- [ ] [73. Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)
+- [ ] [202. Happy Number](https://leetcode.com/problems/happy-number/)
+- [ ] [50. Pow(x, n)](https://leetcode.com/problems/powx-n/)
+- [ ] [146. LRU Cache](https://leetcode.com/problems/lru-cache/)
+- [ ] [380. Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/)

@@ -57,98 +57,98 @@ LeetCode의 `Design` 태그 문제들입니다. "LRU Cache를 구현하라"처�
 클래스 뼈대 잡기, 내부 배열/포인터 관리 연습.
 
 Easy
-- [ ] 1603. Design Parking System
-- [ ] 706. Design HashMap
-- [ ] 232. Implement Queue using Stacks
+- [ ] [1603. Design Parking System](https://leetcode.com/problems/design-parking-system/)
+- [ ] [706. Design HashMap](https://leetcode.com/problems/design-hashmap/)
+- [ ] [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/)
 
 Medium
-- [ ] 707. Design Linked List
-- [ ] 622. Design Circular Queue
-- [ ] 641. Design Circular Deque
-- [ ] (선택) 705. Design HashSet
+- [ ] [707. Design Linked List](https://leetcode.com/problems/design-linked-list/)
+- [ ] [622. Design Circular Queue](https://leetcode.com/problems/design-circular-queue/)
+- [ ] [641. Design Circular Deque](https://leetcode.com/problems/design-circular-deque/)
+- [ ] (선택) [705. Design HashSet](https://leetcode.com/problems/design-hashset/)
 
 ## 2. 해시맵 조합: 모든 연산 O(1)
 
 가장 자주 출제되는 핵심 유형. 해시맵 + 이중 연결 리스트, 해시맵 + 배열.
 
 Easy
-- [ ] 933. Number of Recent Calls
-- [ ] 1656. Design an Ordered Stream
+- [ ] [933. Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/)
+- [ ] [1656. Design an Ordered Stream](https://leetcode.com/problems/design-an-ordered-stream/)
 
 Medium
-- [ ] 146. LRU Cache
-- [ ] 380. Insert Delete GetRandom O(1)
-- [ ] 155. Min Stack
-- [ ] 1472. Design Browser History
-- [ ] (선택, Hard) 460. LFU Cache
-- [ ] (선택, Hard) 381. Insert Delete GetRandom O(1) - Duplicates allowed
-- [ ] (선택, Hard) 432. All O`one Data Structure
+- [ ] [146. LRU Cache](https://leetcode.com/problems/lru-cache/)
+- [ ] [380. Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/)
+- [ ] [155. Min Stack](https://leetcode.com/problems/min-stack/)
+- [ ] [1472. Design Browser History](https://leetcode.com/problems/design-browser-history/)
+- [ ] (선택, Hard) [460. LFU Cache](https://leetcode.com/problems/lfu-cache/)
+- [ ] (선택, Hard) [381. Insert Delete GetRandom O(1) - Duplicates allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/)
+- [ ] (선택, Hard) [432. All O\`one Data Structure](https://leetcode.com/problems/all-oone-data-structure/)
 
 ## 3. 시간/버전 기반 조회
 
 타임스탬프가 단조 증가한다는 조건을 이용해 리스트 + 이분탐색으로 푸는 유형. Rate Limiter, Hit Counter 같은 실무 컴포넌트의 축소판.
 
 Medium
-- [ ] 981. Time Based Key-Value Store
-- [ ] 1146. Snapshot Array
-- [ ] 1348. Tweet Counts Per Frequency
-- [ ] 1396. Design Underground System
-- [ ] 1797. Design Authentication Manager
-- [ ] (선택, Premium) 362. Design Hit Counter
-- [ ] (선택, Premium, Easy) 359. Logger Rate Limiter
+- [ ] [981. Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/)
+- [ ] [1146. Snapshot Array](https://leetcode.com/problems/snapshot-array/)
+- [ ] [1348. Tweet Counts Per Frequency](https://leetcode.com/problems/tweet-counts-per-frequency/)
+- [ ] [1396. Design Underground System](https://leetcode.com/problems/design-underground-system/)
+- [ ] [1797. Design Authentication Manager](https://leetcode.com/problems/design-authentication-manager/)
+- [ ] (선택, Premium) [362. Design Hit Counter](https://leetcode.com/problems/design-hit-counter/)
+- [ ] (선택, Premium, Easy) [359. Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter/)
 
 ## 4. 힙 기반: 스트림과 우선순위
 
 들어오는 데이터에서 최솟값/최댓값/중앙값을 계속 꺼내는 유형. 지연 삭제 패턴이 여기서 나온다.
 
 Easy
-- [ ] 703. Kth Largest Element in a Stream
+- [ ] [703. Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/)
 
 Medium
-- [ ] 1845. Seat Reservation Manager
-- [ ] 2336. Smallest Number in Infinite Set
-- [ ] 2034. Stock Price Fluctuation
-- [ ] 2353. Design a Food Rating System
-- [ ] 355. Design Twitter
-- [ ] (선택, Hard) 295. Find Median from Data Stream
-- [ ] (선택, Hard) 895. Maximum Frequency Stack
+- [ ] [1845. Seat Reservation Manager](https://leetcode.com/problems/seat-reservation-manager/)
+- [ ] [2336. Smallest Number in Infinite Set](https://leetcode.com/problems/smallest-number-in-infinite-set/)
+- [ ] [2034. Stock Price Fluctuation](https://leetcode.com/problems/stock-price-fluctuation/)
+- [ ] [2353. Design a Food Rating System](https://leetcode.com/problems/design-a-food-rating-system/)
+- [ ] [355. Design Twitter](https://leetcode.com/problems/design-twitter/)
+- [ ] (선택, Hard) [295. Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/)
+- [ ] (선택, Hard) [895. Maximum Frequency Stack](https://leetcode.com/problems/maximum-frequency-stack/)
 
 ## 5. 트라이와 문자열 인코딩
 
 접두사 검색, 와일드카드 매칭, 양방향 인코딩.
 
 Medium
-- [ ] 208. Implement Trie (Prefix Tree)
-- [ ] 211. Design Add and Search Words Data Structure
-- [ ] 1268. Search Suggestions System
-- [ ] 535. Encode and Decode TinyURL
-- [ ] (선택) 648. Replace Words
-- [ ] (선택, Premium) 271. Encode and Decode Strings
+- [ ] [208. Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/)
+- [ ] [211. Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/)
+- [ ] [1268. Search Suggestions System](https://leetcode.com/problems/search-suggestions-system/)
+- [ ] [535. Encode and Decode TinyURL](https://leetcode.com/problems/encode-and-decode-tinyurl/)
+- [ ] (선택) [648. Replace Words](https://leetcode.com/problems/replace-words/)
+- [ ] (선택, Premium) [271. Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/)
 
 ## 6. 반복자(Iterator) 설계
 
 "다음 원소를 미리 준비해두는" 패턴. 재귀 구조를 스택으로 평탄화하는 연습.
 
 Medium
-- [ ] 284. Peeking Iterator
-- [ ] 173. Binary Search Tree Iterator
-- [ ] 341. Flatten Nested List Iterator
-- [ ] (선택) 900. RLE Iterator
-- [ ] (선택, Premium) 251. Flatten 2D Vector
+- [ ] [284. Peeking Iterator](https://leetcode.com/problems/peeking-iterator/)
+- [ ] [173. Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/)
+- [ ] [341. Flatten Nested List Iterator](https://leetcode.com/problems/flatten-nested-list-iterator/)
+- [ ] (선택) [900. RLE Iterator](https://leetcode.com/problems/rle-iterator/)
+- [ ] (선택, Premium) [251. Flatten 2D Vector](https://leetcode.com/problems/flatten-2d-vector/)
 
 ## 7. 시나리오형 설계
 
 실제 서비스를 축소한 문제. 요구사항을 정확히 읽고 상태를 빠짐없이 관리하는 연습.
 
 Medium
-- [ ] 2043. Simple Bank System
-- [ ] 1600. Throne Inheritance
-- [ ] 2166. Design Bitset
-- [ ] 2502. Design Memory Allocator
-- [ ] (선택, Hard) 297. Serialize and Deserialize Binary Tree
-- [ ] (선택, Hard) 1206. Design Skiplist
-- [ ] (선택, Hard, Premium) 588. Design In-Memory File System
-- [ ] (선택, Hard, Premium) 642. Design Search Autocomplete System
+- [ ] [2043. Simple Bank System](https://leetcode.com/problems/simple-bank-system/)
+- [ ] [1600. Throne Inheritance](https://leetcode.com/problems/throne-inheritance/)
+- [ ] [2166. Design Bitset](https://leetcode.com/problems/design-bitset/)
+- [ ] [2502. Design Memory Allocator](https://leetcode.com/problems/design-memory-allocator/)
+- [ ] (선택, Hard) [297. Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)
+- [ ] (선택, Hard) [1206. Design Skiplist](https://leetcode.com/problems/design-skiplist/)
+- [ ] (선택, Hard, Premium) [588. Design In-Memory File System](https://leetcode.com/problems/design-in-memory-file-system/)
+- [ ] (선택, Hard, Premium) [642. Design Search Autocomplete System](https://leetcode.com/problems/design-search-autocomplete-system/)
 
 ---
 

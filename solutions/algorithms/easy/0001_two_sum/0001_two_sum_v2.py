@@ -4,6 +4,7 @@ https://leetcode.com/problems/two-sum/
 
 요약: 배열에서 합이 target이 되는 두 인덱스 반환. 답은 정확히 하나.
 패턴: Arrays & Hashing
+유형: Junior, Array, Hash Table
 
 접근: 각 원소 n에 대해 뒤쪽 구간에서 보수(target - n)를 찾고, 있으면 그 인덱스를 반환
 시간: O(n^2)

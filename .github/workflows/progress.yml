@@ -1,0 +1,37 @@
+name: Update progress
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "curriculum-*.md"
+      - "scripts/update_progress.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  progress:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Recalculate progress bars
+        run: python3 scripts/update_progress.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then
+            echo "progress unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md curriculum-*.md
+          git commit -m "chore: update progress bars [skip ci]"
+          git push

@@ -3,6 +3,32 @@
 코딩테스트에 자주 나오는 유형을 하나씩 정복하기 위한 문제 목록입니다.
 [NeetCode 150](https://neetcode.io/practice/practice/neetcode150)과 [LeetCode 75](https://leetcode.com/studyplan/leetcode-75/)를 유형별로 재구성했고, 모든 문제는 LeetCode 기준입니다.
 
+## 진행률
+
+<!-- progress:start -->
+![progress](https://img.shields.io/badge/progress-0%2F142%20%280%25%29-lightgrey)
+
+`░░░░░░░░░░░░░░░░░░░░` **0 / 142** (0%) · 필수만 0 / 107 (0%)
+
+| 유형 | 진행 | 완료 |
+|------|------|------|
+| Arrays & Hashing + Prefix Sum | `░░░░░░░░░░░░░░░░░░░░` | 0 / 9 |
+| Two Pointers | `░░░░░░░░░░░░░░░░░░░░` | 0 / 8 |
+| Sliding Window | `░░░░░░░░░░░░░░░░░░░░` | 0 / 8 |
+| Stack & Monotonic Stack | `░░░░░░░░░░░░░░░░░░░░` | 0 / 10 |
+| Binary Search | `░░░░░░░░░░░░░░░░░░░░` | 0 / 9 |
+| Linked List | `░░░░░░░░░░░░░░░░░░░░` | 0 / 10 |
+| Trees (DFS / BFS / BST) | `░░░░░░░░░░░░░░░░░░░░` | 0 / 11 |
+| Heap / Priority Queue + Trie | `░░░░░░░░░░░░░░░░░░░░` | 0 / 9 |
+| Backtracking | `░░░░░░░░░░░░░░░░░░░░` | 0 / 10 |
+| Graphs I (BFS / DFS) | `░░░░░░░░░░░░░░░░░░░░` | 0 / 10 |
+| Graphs II (위상정렬 / Union-Find / Dijkstra) | `░░░░░░░░░░░░░░░░░░░░` | 0 / 9 |
+| Greedy + Intervals | `░░░░░░░░░░░░░░░░░░░░` | 0 / 11 |
+| DP 1-D | `░░░░░░░░░░░░░░░░░░░░` | 0 / 11 |
+| DP 2-D + Bit Manipulation | `░░░░░░░░░░░░░░░░░░░░` | 0 / 10 |
+| 번외. Matrix / Math + Design | `░░░░░░░░░░░░░░░░░░░░` | 0 / 7 |
+<!-- progress:end -->
+
 ## 진행 방식
 
 - 유형별로 **개념을 먼저 익히고**, Easy로 패턴을 손에 익힌 뒤 Medium으로 넘어갑니다.

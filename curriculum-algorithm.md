@@ -61,7 +61,7 @@
 
 Easy
 - [x] [1. Two Sum](https://leetcode.com/problems/two-sum/)
-- [ ] [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/)
+- [x] [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/)
 - [ ] [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/)
 
 Medium

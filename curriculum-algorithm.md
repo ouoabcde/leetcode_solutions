@@ -65,7 +65,7 @@ Easy
 - [x] [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/)
 
 Medium
-- [ ] [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/)
+- [x] [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/)
 - [ ] [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 - [ ] [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
 - [ ] [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/)

@@ -6,13 +6,13 @@
 ## 진행률
 
 <!-- progress:start -->
-![progress](https://img.shields.io/badge/progress-3%2F142%20%282%25%29-red)
+![progress](https://img.shields.io/badge/progress-4%2F142%20%283%25%29-red)
 
-`░░░░░░░░░░░░░░░░░░░░` **3 / 142** (2%) · 필수만 3 / 107 (3%)
+`█░░░░░░░░░░░░░░░░░░░` **4 / 142** (3%) · 필수만 4 / 107 (4%)
 
 | 유형 | 진행 | 완료 |
 |------|------|------|
-| Arrays & Hashing + Prefix Sum | `███████░░░░░░░░░░░░░` | 3 / 9 |
+| Arrays & Hashing + Prefix Sum | `█████████░░░░░░░░░░░` | 4 / 9 |
 | Two Pointers | `░░░░░░░░░░░░░░░░░░░░` | 0 / 8 |
 | Sliding Window | `░░░░░░░░░░░░░░░░░░░░` | 0 / 8 |
 | Stack & Monotonic Stack | `░░░░░░░░░░░░░░░░░░░░` | 0 / 10 |
